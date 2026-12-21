@@ -3,10 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Easy Electrical Services | Home Electrical Repair & Installation</title>
-  <meta name="description" content="Easy Electrical Services - Fan repair, switch/socket, wiring, MCB, light installation, inverter & emergency electrical services at home." />
-
-  <!-- Tailwind CSS -->
+  <title>Easy Electrical Services | Book Electrician Online</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -14,377 +11,359 @@
         extend: {
           colors: {
             brand: {
-              50: '#f5f3ff',
-              100: '#ede9fe',
-              200: '#ddd6fe',
-              300: '#c4b5fd',
-              400: '#a78bfa',
-              500: '#7c3aed',
-              600: '#6d28d9',
-              700: '#5b21b6',
-              800: '#4c1d95',
-              900: '#2e1065'
+              50:'#f5f3ff',100:'#ede9fe',200:'#ddd6fe',300:'#c4b5fd',400:'#a78bfa',
+              500:'#7c3aed',600:'#6d28d9',700:'#5b21b6',800:'#4c1d95',900:'#2e1065'
             }
           },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif']
-          }
+          fontFamily: { sans: ['Inter','system-ui','sans-serif'] }
         }
       }
     }
   </script>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
   <style>
     html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; }
-    .hero-glow {
-      background:
-        radial-gradient(circle at 15% 20%, rgba(124, 58, 237, 0.18), transparent 35%),
-        radial-gradient(circle at 85% 10%, rgba(59, 130, 246, 0.12), transparent 30%);
-    }
-    .card-hover { transition: all .25s ease; }
-    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(15, 23, 42, .10); }
-    .hide-scrollbar::-webkit-scrollbar { display: none; }
-    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    body { font-family:'Inter',sans-serif; }
+    .hide-scrollbar::-webkit-scrollbar{display:none}
+    .hide-scrollbar{-ms-overflow-style:none;scrollbar-width:none}
+    .img-wrap{background:linear-gradient(135deg,#ede9fe,#c4b5fd)}
+    .card-hover{transition:all .22s ease}
+    .card-hover:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(15,23,42,.12)}
+    .sheet-open{animation:slideUp .25s ease}
+    @keyframes slideUp{from{transform:translateY(100%);opacity:.5}to{transform:translateY(0);opacity:1}}
   </style>
 </head>
+<body class="bg-slate-50 text-slate-900 pb-40 sm:pb-24">
 
-<body class="bg-slate-50 text-slate-900">
-
-  <!-- Top strip -->
-  <div class="bg-slate-900 text-white text-xs sm:text-sm">
-    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center sm:justify-between gap-2">
-      <p class="text-center sm:text-left">⚡ Same-day service • Verified electricians • 30-day service warranty</p>
-      <a href="tel:+919999999999" class="hidden sm:inline-block font-semibold hover:text-brand-300">Call: +91 99999 99999</a>
+  <!-- Top offer strip -->
+  <div class="bg-slate-900 text-white text-[11px] sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center gap-2 text-center">
+      ⚡ Flat ₹100 OFF on first booking • Same-day service • Verified electricians
     </div>
   </div>
 
   <!-- Header -->
-  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2">
-        <span class="w-10 h-10 rounded-2xl bg-brand-600 text-white grid place-items-center text-xl font-black shadow-lg shadow-brand-200">⚡</span>
-        <div>
-          <p class="font-extrabold leading-none text-lg">Easy Electrical</p>
-          <p class="text-[11px] text-slate-500 font-medium">Services at your doorstep</p>
-        </div>
-      </a>
-
-      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
-        <a href="#services" class="hover:text-brand-600">Services</a>
-        <a href="#how" class="hover:text-brand-600">How it works</a>
-        <a href="#pricing" class="hover:text-brand-600">Pricing</a>
-        <a href="#reviews" class="hover:text-brand-600">Reviews</a>
-        <a href="#contact" class="hover:text-brand-600">Contact</a>
-      </nav>
-
-      <div class="flex items-center gap-3">
-        <a href="tel:+919999999999" class="hidden sm:inline-flex items-center gap-2 text-sm font-bold text-slate-700 hover:text-brand-600">
-          📞 +91 99999 99999
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4">
+      <!-- Row 1 -->
+      <div class="h-16 flex items-center justify-between gap-3">
+        <a href="#" class="flex items-center gap-2 shrink-0">
+          <span class="w-9 h-9 rounded-xl bg-brand-600 text-white grid place-items-center text-lg font-black shadow-lg shadow-brand-200">⚡</span>
+          <span class="font-extrabold text-lg hidden sm:block">Easy Electrical</span>
         </a>
-        <a href="#booking" class="bg-brand-600 hover:bg-brand-700 text-white text-sm font-bold px-4 sm:px-5 py-2.5 rounded-xl shadow-lg shadow-brand-200 transition">
-          Book Now
-        </a>
-        <button id="menuBtn" class="md:hidden w-10 h-10 grid place-items-center rounded-xl border border-slate-200 text-slate-700" aria-label="Menu">
-          ☰
+
+        <!-- Location picker -->
+        <button onclick="pickLocation()" class="flex items-center gap-1.5 text-left px-2 py-1 rounded-lg hover:bg-slate-50 min-w-0">
+          <span class="text-brand-600">📍</span>
+          <div class="min-w-0">
+            <p class="text-[10px] text-slate-400 leading-none">Deliver to</p>
+            <p id="locationText" class="text-sm font-bold truncate max-w-[110px] sm:max-w-[160px]">110001, Delhi ▾</p>
+          </div>
         </button>
-      </div>
-    </div>
 
-    <!-- Mobile menu -->
-    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3">
-      <div class="flex flex-col gap-1 text-sm font-semibold text-slate-700">
-        <a href="#services" class="px-3 py-2 rounded-lg hover:bg-slate-50">Services</a>
-        <a href="#how" class="px-3 py-2 rounded-lg hover:bg-slate-50">How it works</a>
-        <a href="#pricing" class="px-3 py-2 rounded-lg hover:bg-slate-50">Pricing</a>
-        <a href="#reviews" class="px-3 py-2 rounded-lg hover:bg-slate-50">Reviews</a>
-        <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-slate-50">Contact</a>
-        <a href="tel:+919999999999" class="px-3 py-2 rounded-lg bg-brand-50 text-brand-700">📞 Call Now</a>
+        <!-- Desktop nav -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600 ml-auto">
+          <a href="#services" class="hover:text-brand-600">Services</a>
+          <a href="#how" class="hover:text-brand-600">How it works</a>
+          <a href="#reviews" class="hover:text-brand-600">Reviews</a>
+          <a href="#contact" class="hover:text-brand-600">Contact</a>
+        </nav>
+
+        <!-- Cart icon -->
+        <button onclick="openCart()" class="relative w-10 h-10 grid place-items-center rounded-xl hover:bg-slate-100">
+          <span class="text-xl">🛒</span>
+          <span id="cartBadge" class="hidden absolute -top-1 -right-1 bg-brand-600 text-white text-[10px] font-bold w-5 h-5 rounded-full grid place-items-center">0</span>
+        </button>
+
+        <button class="hidden sm:inline-block bg-brand-50 text-brand-700 text-sm font-bold px-4 py-2 rounded-xl hover:bg-brand-100">Login</button>
+      </div>
+
+      <!-- Row 2: search -->
+      <div class="pb-3">
+        <div class="relative">
+          <span class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">🔍</span>
+          <input id="searchInput" type="text" placeholder="Search for fan repair, switch, wiring, MCB..."
+            class="w-full rounded-xl border border-slate-200 bg-slate-50 pl-10 pr-4 py-2.5 text-sm outline-none focus:bg-white focus:border-brand-400 focus:ring-4 focus:ring-brand-100" />
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero-glow bg-white border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 py-10 sm:py-16 grid lg:grid-cols-2 gap-10 items-center">
-      <div>
-        <span class="inline-flex items-center gap-2 bg-brand-50 text-brand-700 text-xs sm:text-sm font-bold px-3 py-1.5 rounded-full border border-brand-100">
-          ⚡ Trusted home electrical experts
-        </span>
-
-        <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.05]">
-          Electrical problems?
-          <span class="text-brand-600">Easy fix, doorstep par.</span>
-        </h1>
-
-        <p class="mt-5 text-slate-600 text-base sm:text-lg max-w-xl">
-          Fan, switch, socket, wiring, MCB, light fitting, inverter — verified electricians ke saath fast, safe aur affordable service.
-        </p>
-
-        <div class="mt-6 flex flex-wrap gap-3 text-sm font-semibold">
-          <span class="bg-slate-100 px-3 py-2 rounded-xl">✅ Verified electricians</span>
-          <span class="bg-slate-100 px-3 py-2 rounded-xl">🕒 Same-day service</span>
-          <span class="bg-slate-100 px-3 py-2 rounded-xl">🛡️ 30-day warranty</span>
-        </div>
-
-        <div class="mt-8 flex flex-col sm:flex-row gap-3">
-          <a href="#booking" class="bg-brand-600 hover:bg-brand-700 text-white font-bold px-6 py-3.5 rounded-xl text-center shadow-xl shadow-brand-200 transition">
-            Book a Service
-          </a>
-          <a href="tel:+919999999999" class="bg-white hover:bg-slate-50 text-slate-800 font-bold px-6 py-3.5 rounded-xl text-center border border-slate-300 transition">
-            📞 Call Now
-          </a>
-        </div>
-
-        <div class="mt-8 flex items-center gap-4">
-          <div class="flex -space-x-2">
-            <span class="w-9 h-9 rounded-full bg-brand-200 border-2 border-white grid place-items-center text-sm">👨‍🔧</span>
-            <span class="w-9 h-9 rounded-full bg-blue-200 border-2 border-white grid place-items-center text-sm">👩‍🔧</span>
-            <span class="w-9 h-9 rounded-full bg-amber-200 border-2 border-white grid place-items-center text-sm">👨‍🔧</span>
-          </div>
-          <div>
-            <p class="text-sm font-bold">4.8 ★ rating</p>
-            <p class="text-xs text-slate-500">2,000+ homes served</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Booking card -->
-      <div id="booking" class="bg-white rounded-3xl border border-slate-200 shadow-2xl shadow-slate-200/70 p-5 sm:p-7">
-        <div class="flex items-center justify-between">
-          <div>
-            <h2 class="text-xl font-extrabold">Book your service</h2>
-            <p class="text-sm text-slate-500">Quick booking, WhatsApp confirmation</p>
-          </div>
-          <span class="text-3xl">⚡</span>
-        </div>
-
-        <form id="heroForm" class="mt-5 space-y-4">
-          <div>
-            <label class="text-sm font-bold text-slate-700">Select service</label>
-            <select id="heroService" class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:ring-4 focus:ring-brand-100 focus:border-brand-500">
-              <option value="">Choose a service</option>
-              <option>Fan repair / installation</option>
-              <option>Switch / socket repair</option>
-              <option>House wiring</option>
-              <option>MCB / fuse repair</option>
-              <option>Light / LED fitting</option>
-              <option>Inverter / battery point</option>
-              <option>Emergency electrical service</option>
-            </select>
-          </div>
-
-          <div class="grid sm:grid-cols-2 gap-4">
-            <div>
-              <label class="text-sm font-bold text-slate-700">Your name</label>
-              <input id="heroName" type="text" placeholder="e.g. Rahul" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:ring-4 focus:ring-brand-100 focus:border-brand-500" />
-            </div>
-            <div>
-              <label class="text-sm font-bold text-slate-700">Pincode</label>
-              <input id="heroPincode" type="text" inputmode="numeric" maxlength="6" placeholder="e.g. 110001" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:ring-4 focus:ring-brand-100 focus:border-brand-500" />
-            </div>
-          </div>
-
-          <div>
-            <label class="text-sm font-bold text-slate-700">Mobile number</label>
-            <input id="heroPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" class="mt-1.5 w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none focus:ring-4 focus:ring-brand-100 focus:border-brand-500" />
-          </div>
-
-          <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3.5 rounded-xl transition">
-            Confirm Booking on WhatsApp
-          </button>
-          <p class="text-[11px] text-center text-slate-500">No advance payment required. Final price after inspection.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- Trust strip -->
+  <!-- Categories -->
   <section class="bg-white border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 py-5 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+    <div class="max-w-7xl mx-auto px-4 py-4">
+      <div id="categoryRow" class="flex gap-4 overflow-x-auto hide-scrollbar"></div>
+    </div>
+  </section>
+
+  <!-- Hero promo -->
+  <section class="max-w-7xl mx-auto px-4 pt-5">
+    <div class="rounded-3xl bg-gradient-to-r from-brand-700 via-brand-600 to-brand-500 text-white p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl shadow-brand-200">
       <div>
-        <p class="text-2xl font-black text-brand-600">2,000+</p>
-        <p class="text-xs sm:text-sm text-slate-500 font-medium">Homes served</p>
+        <p class="text-brand-100 text-xs font-bold uppercase tracking-wider">Doorstep electrical service</p>
+        <h1 class="mt-1 text-2xl sm:text-3xl font-black leading-tight">Electrician chahiye? 60 min me aa jaayega ⚡</h1>
+        <p class="mt-2 text-brand-100 text-sm">Verified experts • Transparent pricing • 30-day warranty</p>
       </div>
-      <div>
-        <p class="text-2xl font-black text-brand-600">4.8★</p>
-        <p class="text-xs sm:text-sm text-slate-500 font-medium">Average rating</p>
-      </div>
-      <div>
-        <p class="text-2xl font-black text-brand-600">60 min</p>
-        <p class="text-xs sm:text-sm text-slate-500 font-medium">Fast response</p>
-      </div>
-      <div>
-        <p class="text-2xl font-black text-brand-600">30 Days</p>
-        <p class="text-xs sm:text-sm text-slate-500 font-medium">Service warranty</p>
+      <div class="flex gap-3 w-full sm:w-auto">
+        <a href="#services" class="flex-1 sm:flex-none text-center bg-white text-brand-700 font-extrabold px-5 py-3 rounded-xl hover:bg-brand-50">Browse Services</a>
+        <a href="tel:+919999999999" class="flex-1 sm:flex-none text-center bg-slate-900 text-white font-extrabold px-5 py-3 rounded-xl hover:bg-slate-800">📞 Call</a>
       </div>
     </div>
   </section>
 
-  <!-- Services -->
-  <section id="services" class="py-14 sm:py-20">
-    <div class="max-w-7xl mx-auto px-4">
-      <div class="max-w-2xl">
-        <p class="text-brand-600 font-bold text-sm uppercase tracking-wider">Our services</p>
-        <h2 class="mt-2 text-3xl sm:text-4xl font-black tracking-tight">Har electrical kaam, ek hi jagah</h2>
-        <p class="mt-3 text-slate-600">Small repair se leke complete wiring tak — trained electricians with proper tools and safety check.</p>
+  <!-- Services grid -->
+  <section id="services" class="max-w-7xl mx-auto px-4 py-8">
+    <div class="flex items-end justify-between mb-5">
+      <div>
+        <h2 id="servicesTitle" class="text-2xl sm:text-3xl font-black tracking-tight">Popular services</h2>
+        <p class="text-sm text-slate-500 mt-1">Book multiple services in one visit</p>
       </div>
+      <span id="servicesCount" class="text-xs font-bold text-slate-500"></span>
+    </div>
 
-      <div class="mt-9 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <!-- Card 1 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-brand-50 grid place-items-center text-2xl">🌀</div>
-          <h3 class="mt-4 font-extrabold">Fan Repair & Install</h3>
-          <p class="mt-1.5 text-sm text-slate-600">Fan not working, slow speed, noise, regulator issue or new fan installation.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">Starting ₹149</p>
-        </div>
+    <div id="servicesGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"></div>
 
-        <!-- Card 2 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-blue-50 grid place-items-center text-2xl">🔌</div>
-          <h3 class="mt-4 font-extrabold">Switch & Socket</h3>
-          <p class="mt-1.5 text-sm text-slate-600">Broken switch, sparking socket, loose connection, new point installation.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">Starting ₹99</p>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-amber-50 grid place-items-center text-2xl">💡</div>
-          <h3 class="mt-4 font-extrabold">Light & LED Fitting</h3>
-          <p class="mt-1.5 text-sm text-slate-600">Tube light, LED panel, chandelier, spot light and decorative fitting.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">Starting ₹129</p>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-rose-50 grid place-items-center text-2xl">⚡</div>
-          <h3 class="mt-4 font-extrabold">MCB / Fuse Repair</h3>
-          <p class="mt-1.5 text-sm text-slate-600">Frequent tripping, fuse blow, MCB replacement and load check.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">Starting ₹199</p>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-emerald-50 grid place-items-center text-2xl">🧵</div>
-          <h3 class="mt-4 font-extrabold">House Wiring</h3>
-          <p class="mt-1.5 text-sm text-slate-600">New wiring, old wire replacement, concealment and cable management.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">On inspection</p>
-        </div>
-
-        <!-- Card 6 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-purple-50 grid place-items-center text-2xl">🔋</div>
-          <h3 class="mt-4 font-extrabold">Inverter & Battery</h3>
-          <p class="mt-1.5 text-sm text-slate-600">Inverter point, battery connection, changeover and backup setup.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">Starting ₹299</p>
-        </div>
-
-        <!-- Card 7 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-slate-100 grid place-items-center text-2xl">🛠️</div>
-          <h3 class="mt-4 font-extrabold">Appliance Point</h3>
-          <p class="mt-1.5 text-sm text-slate-600">AC, geyser, microwave, washing machine ke liye dedicated power point.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">Starting ₹249</p>
-        </div>
-
-        <!-- Card 8 -->
-        <div class="card-hover bg-white rounded-2xl border border-slate-200 p-5">
-          <div class="w-12 h-12 rounded-2xl bg-red-50 grid place-items-center text-2xl">🚨</div>
-          <h3 class="mt-4 font-extrabold">Emergency Service</h3>
-          <p class="mt-1.5 text-sm text-slate-600">Power failure, burning smell, short circuit — urgent help available.</p>
-          <p class="mt-4 text-sm font-bold text-brand-700">Call for priority</p>
-        </div>
-      </div>
+    <div id="noResults" class="hidden text-center py-16">
+      <p class="text-5xl">🔍</p>
+      <p class="mt-3 font-bold">Koi service nahi mili</p>
+      <p class="text-sm text-slate-500">Try another keyword or category</p>
     </div>
   </section>
 
   <!-- How it works -->
-  <section id="how" class="bg-white border-y border-slate-200 py-14 sm:py-20">
+  <section id="how" class="bg-white border-y border-slate-200 py-14">
     <div class="max-w-7xl mx-auto px-4">
       <div class="text-center max-w-2xl mx-auto">
         <p class="text-brand-600 font-bold text-sm uppercase tracking-wider">How it works</p>
-        <h2 class="mt-2 text-3xl sm:text-4xl font-black tracking-tight">3 easy steps me service book karo</h2>
+        <h2 class="mt-2 text-3xl font-black tracking-tight">3 easy steps</h2>
       </div>
-
-      <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <div class="mt-10 grid md:grid-cols-3 gap-5">
         <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
           <span class="w-10 h-10 rounded-xl bg-brand-600 text-white grid place-items-center font-black">1</span>
-          <h3 class="mt-4 text-lg font-extrabold">Service choose karo</h3>
-          <p class="mt-2 text-sm text-slate-600">Apni problem select karo aur pincode, mobile number fill karo.</p>
+          <h3 class="mt-4 text-lg font-extrabold">Services add karo</h3>
+          <p class="mt-2 text-sm text-slate-600">Apni zaroorat ke services cart me add karo.</p>
         </div>
-
         <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
           <span class="w-10 h-10 rounded-xl bg-brand-600 text-white grid place-items-center font-black">2</span>
-          <h3 class="mt-4 text-lg font-extrabold">Electrician assign hota hai</h3>
-          <p class="mt-2 text-sm text-slate-600">Verified electrician ko aapki request bheji jaati hai with service details.</p>
+          <h3 class="mt-4 text-lg font-extrabold">Electrician assign</h3>
+          <p class="mt-2 text-sm text-slate-600">Verified electrician 60 min me pahunchta hai.</p>
         </div>
-
         <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200">
           <span class="w-10 h-10 rounded-xl bg-brand-600 text-white grid place-items-center font-black">3</span>
-          <h3 class="mt-4 text-lg font-extrabold">Work complete + warranty</h3>
-          <p class="mt-2 text-sm text-slate-600">Kaam ke baad safety check aur 30-day service warranty milti hai.</p>
+          <h3 class="mt-4 text-lg font-extrabold">Work + warranty</h3>
+          <p class="mt-2 text-sm text-slate-600">Safety check ke saath 30-day service warranty.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Why choose us -->
-  <section class="py-14 sm:py-20">
-    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center">
+  <!-- Reviews -->
+  <section id="reviews" class="max-w-7xl mx-auto px-4 py-14">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-brand-600 font-bold text-sm uppercase tracking-wider">Reviews</p>
+      <h2 class="mt-2 text-3xl font-black tracking-tight">4.8 ★ • 2,000+ homes served</h2>
+    </div>
+    <div class="mt-9 grid md:grid-cols-3 gap-5">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6">
+        <p class="text-amber-500 font-bold">★★★★★</p>
+        <p class="mt-3 text-sm text-slate-600">“Fan repair 45 min me ho gaya. Clean work aur fair price.”</p>
+        <p class="mt-4 font-bold text-sm">Rahul Sharma</p>
+        <p class="text-xs text-slate-500">Dwarka, Delhi</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-6">
+        <p class="text-amber-500 font-bold">★★★★★</p>
+        <p class="mt-3 text-sm text-slate-600">“Socket sparking thi, emergency me aaye aur safe fix kiya.”</p>
+        <p class="mt-4 font-bold text-sm">Priya Verma</p>
+        <p class="text-xs text-slate-500">Noida</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 p-6">
+        <p class="text-amber-500 font-bold">★★★★★</p>
+        <p class="mt-3 text-sm text-slate-600">“Wiring estimate clear tha, koi hidden charge nahi.”</p>
+        <p class="mt-4 font-bold text-sm">Amit Kumar</p>
+        <p class="text-xs text-slate-500">Gurugram</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-white border-t border-slate-200 py-14">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-10">
       <div>
-        <p class="text-brand-600 font-bold text-sm uppercase tracking-wider">Why Easy Electrical</p>
-        <h2 class="mt-2 text-3xl sm:text-4xl font-black tracking-tight">Safe, transparent aur reliable service</h2>
-        <p class="mt-4 text-slate-600">Hum sirf repair nahi karte — proper diagnosis, safety check aur clear pricing dete hain. Isliye ghar walon ko tension-free experience milta hai.</p>
-
-        <div class="mt-7 space-y-4">
-          <div class="flex gap-3">
-            <span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 grid place-items-center font-bold">✓</span>
-            <div>
-              <p class="font-extrabold">Verified & trained electricians</p>
-              <p class="text-sm text-slate-600">ID verification aur skill check ke baad hi on-board hote hain.</p>
-            </div>
-          </div>
-
-          <div class="flex gap-3">
-            <span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 grid place-items-center font-bold">✓</span>
-            <div>
-              <p class="font-extrabold">Clear pricing before work</p>
-              <p class="text-sm text-slate-600">Inspection ke baad estimate milta hai, hidden charges nahi.</p>
-            </div>
-          </div>
-
-          <div class="flex gap-3">
-            <span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 grid place-items-center font-bold">✓</span>
-            <div>
-              <p class="font-extrabold">30-day service warranty</p>
-              <p class="text-sm text-slate-600">Same issue dobara aaye to free revisit.</p>
-            </div>
-          </div>
-
-          <div class="flex gap-3">
-            <span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 grid place-items-center font-bold">✓</span>
-            <div>
-              <p class="font-extrabold">Safety-first approach</p>
-              <p class="text-sm text-slate-600">Proper tools, PPE aur load testing ke saath kaam.</p>
-            </div>
-          </div>
+        <p class="text-brand-600 font-bold text-sm uppercase tracking-wider">Contact</p>
+        <h2 class="mt-2 text-3xl font-black tracking-tight">Custom enquiry? Message karo</h2>
+        <p class="mt-3 text-slate-600">Bade kaam ya estimate ke liye form fill karo. Emergency ke liye direct call.</p>
+        <div class="mt-6 space-y-3 text-sm">
+          <p>📞 <a href="tel:+919999999999" class="font-semibold hover:text-brand-600">+91 99999 99999</a></p>
+          <p>💬 <a href="https://wa.me/919999999999" target="_blank" class="font-semibold hover:text-brand-600">WhatsApp chat</a></p>
+          <p>🕒 Mon–Sun, 8 AM – 9 PM</p>
+          <p>📍 Delhi NCR</p>
         </div>
       </div>
+      <form id="contactForm" class="bg-slate-50 rounded-3xl border border-slate-200 p-6 space-y-4">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <input id="cName" type="text" placeholder="Your name" class="rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:ring-4 focus:ring-brand-100 focus:border-brand-500" />
+          <input id="cPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile" class="rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:ring-4 focus:ring-brand-100 focus:border-brand-500" />
+        </div>
+        <textarea id="cMessage" rows="4" placeholder="Apni problem likho..." class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:ring-4 focus:ring-brand-100 focus:border-brand-500"></textarea>
+        <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-3.5 rounded-xl">Send on WhatsApp</button>
+      </form>
+    </div>
+  </section>
 
-      <div class="bg-slate-900 rounded-3xl p-7 sm:p-9 text-white shadow-2xl">
-        <p class="text-brand-300 font-bold text-sm uppercase tracking-wider">Service promise</p>
-        <h3 class="mt-3 text-3xl font-black leading-tight">Aapka ghar safe, aapka kaam easy.</h3>
-        <p class="mt-4 text-slate-300 text-sm">Emergency se routine repair tak — ek call par electrician available.</p>
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 pt-10 pb-24 sm:pb-10">
+    <div class="max-w-7xl mx-auto px-4 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="w-9 h-9 rounded-xl bg-brand-600 text-white grid place-items-center text-lg font-black">⚡</span>
+          <span class="font-extrabold text-white">Easy Electrical</span>
+        </div>
+        <p class="mt-3 text-sm text-slate-400">Verified electricians, transparent pricing, doorstep service.</p>
+      </div>
+      <div>
+        <p class="font-bold text-white text-sm">Services</p>
+        <ul class="mt-3 space-y-2 text-sm text-slate-400">
+          <li><a href="#services" class="hover:text-white">Fan repair</a></li>
+          <li><a href="#services" class="hover:text-white">Switch & socket</a></li>
+          <li><a href="#services" class="hover:text-white">House wiring</a></li>
+          <li><a href="#services" class="hover:text-white">Emergency service</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-bold text-white text-sm">Company</p>
+        <ul class="mt-3 space-y-2 text-sm text-slate-400">
+          <li><a href="#how" class="hover:text-white">How it works</a></li>
+          <li><a href="#reviews" class="hover:text-white">Reviews</a></li>
+          <li><a href="#contact" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-bold text-white text-sm">Get help</p>
+        <ul class="mt-3 space-y-2 text-sm text-slate-400">
+          <li><a href="tel:+919999999999" class="hover:text-white">📞 +91 99999 99999</a></li>
+          <li><a href="https://wa.me/919999999999" target="_blank" class="hover:text-white">💬 WhatsApp</a></li>
+          <li>🕒 8 AM – 9 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 mt-8">
+      <div class="max-w-7xl mx-auto px-4 py-4 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-2">
+        <p>© <span id="year"></span> Easy Electrical Services</p>
+        <p>Designed for quick home service booking</p>
+      </div>
+    </div>
+  </footer>
 
-        <div class="mt-7 grid grid-cols-2 gap-4">
-          <div class="bg-white/10 rounded-2xl p-4">
-            <p class="text-2xl font-black">60 min</p>
-            <p class="text-xs text-slate-300 mt-1">Fast response</p>
-          </div>
-          <div class="bg-white/10 rounded-2xl p-4">
-            <p class="text-2xl font-black">0 ₹</p>
-   
+  <!-- Sticky cart bar -->
+  <div id="cartBar" class="hidden fixed bottom-16 sm:bottom-4 left-0 right-0 z-40 mx-auto max-w-xl px-3">
+    <div class="bg-slate-900 text-white rounded-2xl px-4 py-3 flex items-center justify-between shadow-2xl">
+      <div>
+        <p id="cartBarCount" class="text-[11px] text-slate-400 leading-none">0 items</p>
+        <p id="cartBarTotal" class="font-extrabold text-lg leading-tight">₹0</p>
+      </div>
+      <button onclick="openCart()" class="bg-brand-600 hover:bg-brand-700 text-white font-bold px-5 py-2.5 rounded-xl">View Cart</button>
+    </div>
+  </div>
+
+  <!-- Cart bottom sheet -->
+  <div id="cartModal" class="hidden fixed inset-0 z-[60]">
+    <div class="absolute inset-0 bg-black/50" onclick="closeCart()"></div>
+    <div class="absolute left-0 right-0 bottom-0 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 sm:bottom-auto sm:max-w-lg sm:w-full sm:rounded-3xl bg-white rounded-t-3xl max-h-[85vh] flex flex-col sheet-open">
+      <div class="p-5 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-extrabold">Your Cart</h3>
+          <p id="cartModalCount" class="text-xs text-slate-500">0 items</p>
+        </div>
+        <button onclick="closeCart()" class="w-9 h-9 grid place-items-center rounded-xl hover:bg-slate-100 text-xl">✕</button>
+      </div>
+
+      <div id="cartItems" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+      <div class="p-5 border-t border-slate-200 bg-slate-50 rounded-b-3xl sm:rounded-b-3xl">
+        <div class="flex justify-between items-center mb-3">
+          <span class="text-sm text-slate-500 font-semibold">Total</span>
+          <span id="cartModalTotal" class="text-2xl font-black">₹0</span>
+        </div>
+        <button onclick="checkout()" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-extrabold py-3.5 rounded-xl">Book on WhatsApp →</button>
+        <p class="text-[11px] text-center text-slate-400 mt-2">No advance payment • Final price after inspection</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile bottom nav -->
+  <nav class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200 h-14 grid grid-cols-4">
+    <a href="#" class="flex flex-col items-center justify-center gap-0.5 text-brand-600">
+      <span class="text-lg">🏠</span><span class="text-[10px] font-bold">Home</span>
+    </a>
+    <a href="#services" class="flex flex-col items-center justify-center gap-0.5 text-slate-500">
+      <span class="text-lg">🛠️</span><span class="text-[10px] font-semibold">Services</span>
+    </a>
+    <a href="#how" class="flex flex-col items-center justify-center gap-0.5 text-slate-500">
+      <span class="text-lg">📋</span><span class="text-[10px] font-semibold">Bookings</span>
+    </a>
+    <a href="tel:+919999999999" class="flex flex-col items-center justify-center gap-0.5 text-slate-500">
+      <span class="text-lg">📞</span><span class="text-[10px] font-semibold">Call</span>
+    </a>
+  </nav>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919999999999?text=Hi%2C%20mujhe%20electrical%20service%20book%20karni%20hai."
+     target="_blank"
+     class="hidden sm:grid fixed bottom-24 right-6 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white place-items-center text-2xl shadow-2xl shadow-emerald-300">
+    💬
+  </a>
+
+  <script>
+    /* ============ CONFIG ============ */
+    const PHONE = "919999999999"; // ⚠️ apna WhatsApp number (country code, no +)
+
+    /* ============ DATA ============ */
+    const SERVICES = [
+      { id:'fan', cat:'fan', name:'Fan Repair & Installation', price:149, rating:4.8, reviews:'12k',
+        img:'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&q=80',
+        desc:'Fan not working, slow speed, noise, regulator issue or new installation.' },
+      { id:'switch', cat:'switch', name:'Switch & Socket Repair', price:99, rating:4.9, reviews:'18k',
+        img:'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+        desc:'Broken switch, sparking socket, loose connection, new point.' },
+      { id:'light', cat:'light', name:'Light & LED Fitting', price:129, rating:4.7, reviews:'9k',
+        img:'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80',
+        desc:'Tube light, LED panel, chandelier, spot light fitting.' },
+      { id:'mcb', cat:'mcb', name:'MCB & Fuse Repair', price:199, rating:4.8, reviews:'7k',
+        img:'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80',
+        desc:'Frequent tripping, fuse blow, MCB replacement, load check.' },
+      { id:'wiring', cat:'wiring', name:'House Wiring', price:499, rating:4.6, reviews:'5k',
+        img:'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600&q=80',
+        desc:'New wiring, old wire replacement, concealment.' },
+      { id:'inverter', cat:'inverter', name:'Inverter & Battery', price:299, rating:4.7, reviews:'4k',
+        img:'https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=600&q=80',
+        desc:'Inverter point, battery connection, changeover setup.' },
+      { id:'appliance', cat:'appliance', name:'Appliance Power Point', price:249, rating:4.8, reviews:'8k',
+        img:'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80',
+        desc:'AC, geyser, microwave, washing machine dedicated point.' },
+      { id:'emergency', cat:'emergency', name:'Emergency Electrical Service', price:349, rating:4.9, reviews:'6k',
+        img:'https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&q=80',
+        desc:'Power failure, burning smell, short circuit — urgent help.' }
+    ];
+
+    const CATEGORIES = [
+      { id:'all', label:'All', emoji:'🏠' },
+      { id:'fan', label:'Fan', emoji:'🌀' },
+      { id:'switch', label:'Switch', emoji:'🔌' },
+      { id:'light', label:'Light', emoji:'💡' },
+      { id:'wiring', label:'Wiring', emoji:'🧵' },
+      { id:'mcb', label:'MCB', emoji:'⚡' },
+      { id:'inverter', label:'Inverter', emoji:'🔋' },
+      { id:'appliance', label:'Appliance', emoji:'🛠️' },
+      { id:'emergency', label:'Emergency', emoji:'🚨' }
+    ];
+
+    /* ============ STATE ============ */
+    let cart = {};            // { id: qty }
+    let activeCategory = 'all';
+
+    /* ============ RENDER CATEGORIES ============ */
+    function renderCategories() {
+      const row = document.getElementById('categoryRow');
+      row.innerHTML = CATEGORIES.map(c => `
+        <button o
